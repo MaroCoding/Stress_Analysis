@@ -1,0 +1,50 @@
+Major,Stress_Level,Avg_Sleep_Hours,Avg_Study_Hours,Phone_Usage_Hours,Frequency_Overwhelmed,Physically_Active,Active_Days_Per_Week
+Computer Science,10,5,4,8,Always,No,0
+Computer Science,8,6,3,3,Always,No,0
+Computer Engineering,9,4,9,3,Sometimes,No,0
+Computer Science,5,7,4,4,Often,Yes,3
+Computer Science,9,8,10,4,Always,No,0
+Engineering,8,5,5,3,Often,Yes,4
+Interior Design,7,7,2,3,Often,Yes,3
+Computer Science,4,9,2,5,Rarely,Yes,5
+Computer Science,8,7,5,9,Often,Yes,3
+Computer Engineering,6,8,2,3,Sometimes,Yes,6
+Computer Science,7,8,2,3,Sometimes,Yes,6
+Computer Science,8,6,1,7,Often,Yes,5
+Pharmacy,1,8,2,8,Sometimes,Yes,6
+Pharmacy,8,6,3,4,Often,Yes,2
+Engineering,8,6,2,3,Often,Yes,3
+Industrial Design,8,6,4,6,Always,Yes,3
+Computer Science,6,7,2,5,Rarely,Yes,3
+Computer Engineering,7,6,4,2,Often,Yes,4
+Accounting,7,8,3,2,Sometimes,Yes,4
+Computer Science,4,9,3,5,Sometimes,Yes,4
+Business,5,10,4,5,Rarely,No,0
+Law,5,6,1,8,Sometimes,Yes,5
+Computer Science,3,5,1,3,Sometimes,Yes,4
+Pharmacy,6,6,4,4,Sometimes,No,0
+Engineering,9,6,4,4,Often,Yes,2
+Computer Science,7,6,3,3,Sometimes,Yes,6
+Computer Science,9,6,1,5,Always,No,0
+Computer Science,8,6,3,2,Often,Yes,5
+Computer Engineering,3,9,1,6,Sometimes,Yes,5
+Business,10,7,2,3,Sometimes,Yes,6
+Computer Engineering,5,4,3,4,Sometimes,Yes,4
+Computer Science,2,6,3,3,Sometimes,Yes,4
+Computer Science,6,8,5,3,Sometimes,Yes,5
+Business,5,6,2,4,Rarely,Yes,6
+Business,7,7,1,5,Often,Yes,4
+Accounting,6,6,1,4,Often,Yes,5
+Computer Science,5,4,6,4,Sometimes,Yes,3
+Computer Engineering,3,7,1,5,Always,Yes,2
+Computer Science,6,6,2,7,Always,No,0
+Computer Engineering,3,5,1,3,Often,No,0
+Law,9,6,4,6,Sometimes,Yes,3
+Computer Science,5,6,3,2,Always,Yes,2
+Computer Science,3,8,4,6,Always,Yes,2
+Business,4,5,6,3,Sometimes,Yes,3
+Computer Science,10,8,3,3,Sometimes,Yes,3
+Interior Design,6,6,4,5,Sometimes,No,0
+Law,3,6,1,4,Rarely,Yes,2
+Law,10,8,6,5,Often,Yes,3
+Computer Engineering,9,7,2,3,Rarely,Yes,2
